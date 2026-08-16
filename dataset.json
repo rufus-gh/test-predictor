@@ -1,0 +1,3202 @@
+[
+  {
+    "id": 1,
+    "latex": "\\sum_{j=0}^{\\infty} 3\\left(\\frac{1}{2}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "p-series",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/2, and |r| = 1/2 < 1, so it converges to 3/(1-1/2).",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 2,
+    "latex": "\\sum_{j=1}^{\\infty} 5\\left(\\frac{1}{3}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/3, and |r| = 1/3 < 1, so it converges to 5/(1-1/3).",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 3,
+    "latex": "\\sum_{j=0}^{\\infty} 2\\left(\\frac{2}{5}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 2/5, and |r| = 2/5 < 1, so it converges to 2/(1-2/5).",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 4,
+    "latex": "\\sum_{j=1}^{\\infty} 7\\left(\\frac{1}{4}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Absolute convergence",
+      "p-series",
+      "Alternating"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/4, and |r| = 1/4 < 1, so it converges to 7/(1-1/4).",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 5,
+    "latex": "\\sum_{j=2}^{\\infty} 4\\left(\\frac{3}{4}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "p-series",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 3/4, and |r| = 3/4 < 1, so it converges to 4/(1-3/4).",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 6,
+    "latex": "\\sum_{j=0}^{\\infty} \\left(\\frac{5}{6}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 5/6, and |r| = 5/6 < 1, so it converges to 1/(1-5/6).",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 7,
+    "latex": "\\sum_{j=1}^{\\infty} 6\\left(\\frac{2}{3}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 2/3, and |r| = 2/3 < 1, so it converges to 6/(1-2/3).",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 8,
+    "latex": "\\sum_{j=0}^{\\infty} \\frac{1}{2}\\left(\\frac{1}{2}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Absolute convergence",
+      "p-series",
+      "Alternating"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/2, and |r| = 1/2 < 1, so it converges to \\frac{1}{2}/(1-1/2).",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 9,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3}{2}\\left(\\frac{1}{3}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "p-series",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/3, and |r| = 1/3 < 1, so it converges to \\frac{3}{2}/(1-1/3).",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 10,
+    "latex": "\\sum_{j=0}^{\\infty} 9\\left(\\frac{1}{5}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/5, and |r| = 1/5 < 1, so it converges to 9/(1-1/5).",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 11,
+    "latex": "\\sum_{j=2}^{\\infty} 2\\left(\\frac{4}{5}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 4/5, and |r| = 4/5 < 1, so it converges to 2/(1-4/5).",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 12,
+    "latex": "\\sum_{j=1}^{\\infty} 5\\left(\\frac{2}{7}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Absolute convergence",
+      "p-series",
+      "Alternating"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 2/7, and |r| = 2/7 < 1, so it converges to 5/(1-2/7).",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 13,
+    "latex": "\\sum_{j=0}^{\\infty} 8\\left(\\frac{1}{6}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "p-series",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/6, and |r| = 1/6 < 1, so it converges to 8/(1-1/6).",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 14,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{5}{2}\\left(\\frac{3}{5}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 3/5, and |r| = 3/5 < 1, so it converges to \\frac{5}{2}/(1-3/5).",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 15,
+    "latex": "\\sum_{j=0}^{\\infty} 3\\left(\\frac{1}{7}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/7, and |r| = 1/7 < 1, so it converges to 3/(1-1/7).",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 16,
+    "latex": "\\sum_{j=1}^{\\infty} 10\\left(\\frac{1}{8}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Absolute convergence",
+      "p-series",
+      "Alternating"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/8, and |r| = 1/8 < 1, so it converges to 10/(1-1/8).",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 17,
+    "latex": "\\sum_{j=2}^{\\infty} 4\\left(\\frac{5}{9}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "p-series",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 5/9, and |r| = 5/9 < 1, so it converges to 4/(1-5/9).",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 18,
+    "latex": "\\sum_{j=0}^{\\infty} 6\\left(\\frac{3}{8}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 3/8, and |r| = 3/8 < 1, so it converges to 6/(1-3/8).",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 19,
+    "latex": "\\sum_{j=1}^{\\infty} 7\\left(\\frac{2}{9}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 2/9, and |r| = 2/9 < 1, so it converges to 7/(1-2/9).",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 20,
+    "latex": "\\sum_{j=0}^{\\infty} \\frac{7}{2}\\left(\\frac{1}{4}\\right)^j",
+    "answer": "Geometric series",
+    "distractors": [
+      "Absolute convergence",
+      "p-series",
+      "Alternating"
+    ],
+    "justification": "This is exactly a geometric series with ratio r = 1/4, and |r| = 1/4 < 1, so it converges to \\frac{7}{2}/(1-1/4).",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 21,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j^{2}}",
+    "answer": "p-series",
+    "distractors": [
+      "Geometric series",
+      "Ratio",
+      "Alternating"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 2 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 22,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3}{j^{3}}",
+    "answer": "p-series",
+    "distractors": [
+      "Ratio",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 3 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 23,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2}{j^{4}}",
+    "answer": "p-series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 4 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 24,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{5}{j^{\\frac{3}{2}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "Geometric series"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{3}{2} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 25,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{4}{j^{\\frac{5}{2}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Absolute convergence",
+      "Geometric series",
+      "Ratio"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{5}{2} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 26,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{1}{j^{5}}",
+    "answer": "p-series",
+    "distractors": [
+      "Geometric series",
+      "Ratio",
+      "Alternating"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 5 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 27,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{6}{j^{\\frac{7}{2}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Ratio",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{7}{2} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 28,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{2}{j^{\\frac{9}{4}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{9}{4} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 29,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{7}{j^{3}}",
+    "answer": "p-series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "Geometric series"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 3 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 30,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3}{j^{\\frac{7}{3}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Absolute convergence",
+      "Geometric series",
+      "Ratio"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{7}{3} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 31,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{2 j^{2}}",
+    "answer": "p-series",
+    "distractors": [
+      "Geometric series",
+      "Ratio",
+      "Alternating"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 2 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 32,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3}{2 j^{\\frac{5}{3}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Ratio",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{5}{3} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 33,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{9}{j^{4}}",
+    "answer": "p-series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 4 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 34,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2}{j^{\\frac{11}{4}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "Geometric series"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{11}{4} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 35,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{5}{j^{2}}",
+    "answer": "p-series",
+    "distractors": [
+      "Absolute convergence",
+      "Geometric series",
+      "Ratio"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 2 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 36,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{8}{j^{3}}",
+    "answer": "p-series",
+    "distractors": [
+      "Geometric series",
+      "Ratio",
+      "Alternating"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 3 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 37,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{5}{2 j^{\\frac{13}{4}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Ratio",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{13}{4} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 38,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{4}{j^{\\frac{9}{5}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Absolute convergence"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{9}{5} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 39,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{6}{j^{2}}",
+    "answer": "p-series",
+    "distractors": [
+      "Conditional convergence",
+      "Absolute convergence",
+      "Geometric series"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = 2 > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 40,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{3}{j^{\\frac{11}{5}}}",
+    "answer": "p-series",
+    "distractors": [
+      "Absolute convergence",
+      "Geometric series",
+      "Ratio"
+    ],
+    "justification": "This is exactly a p-series c/j^p with p = \\frac{11}{5} > 1, so it converges by the p-series test.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 41,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2+\\sin j}{j^{2}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Absolute convergence"
+    ],
+    "justification": "Since 2+\\sin j is always between 1 and 3, the term is bounded by 3/j^2 termwise, and \\sum 1/j^2 converges (p=2>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 42,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2+\\sin j}{j^{3}}",
+    "answer": "Comparison",
+    "distractors": [
+      "p-series",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "Since 2+\\sin j is always between 1 and 3, the term is bounded by 3/j^3 termwise, and \\sum 1/j^3 converges (p=3>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 43,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2+\\sin j}{j^{4}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "Since 2+\\sin j is always between 1 and 3, the term is bounded by 3/j^4 termwise, and \\sum 1/j^4 converges (p=4>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 44,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3+\\sin j}{j^{2}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "Since 3+\\sin j is always between 2 and 4, the term is bounded by 4/j^2 termwise, and \\sum 1/j^2 converges (p=2>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 45,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3+\\sin j}{j^{3}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "Since 3+\\sin j is always between 2 and 4, the term is bounded by 4/j^3 termwise, and \\sum 1/j^3 converges (p=3>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 46,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3+\\sin j}{j^{4}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Absolute convergence"
+    ],
+    "justification": "Since 3+\\sin j is always between 2 and 4, the term is bounded by 4/j^4 termwise, and \\sum 1/j^4 converges (p=4>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 47,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2+\\cos j}{j^{2}}",
+    "answer": "Comparison",
+    "distractors": [
+      "p-series",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "Since 2+\\cos j is always between 1 and 3, the term is bounded by 3/j^2 termwise, and \\sum 1/j^2 converges (p=2>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 48,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2+\\cos j}{j^{3}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "Since 2+\\cos j is always between 1 and 3, the term is bounded by 3/j^3 termwise, and \\sum 1/j^3 converges (p=3>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 49,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2+\\cos j}{j^{4}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "Since 2+\\cos j is always between 1 and 3, the term is bounded by 3/j^4 termwise, and \\sum 1/j^4 converges (p=4>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 50,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3+\\cos j}{j^{2}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "Since 3+\\cos j is always between 2 and 4, the term is bounded by 4/j^2 termwise, and \\sum 1/j^2 converges (p=2>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 51,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3+\\cos j}{j^{3}}",
+    "answer": "Comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Absolute convergence"
+    ],
+    "justification": "Since 3+\\cos j is always between 2 and 4, the term is bounded by 4/j^3 termwise, and \\sum 1/j^3 converges (p=3>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 52,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3+\\cos j}{j^{4}}",
+    "answer": "Comparison",
+    "distractors": [
+      "p-series",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "Since 3+\\cos j is always between 2 and 4, the term is bounded by 4/j^4 termwise, and \\sum 1/j^4 converges (p=4>1), so by direct comparison the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 53,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j^2+1j}",
+    "answer": "Comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "Since j^2+1j \\ge j^2 for j\\ge1, we get 0 < 1/(j^2+1j) \\le 1/j^2 termwise, and \\sum 1/j^2 converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 54,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j^2+2j}",
+    "answer": "Comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "Since j^2+2j \\ge j^2 for j\\ge1, we get 0 < 1/(j^2+2j) \\le 1/j^2 termwise, and \\sum 1/j^2 converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 55,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j^2+3j}",
+    "answer": "Comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "Since j^2+3j \\ge j^2 for j\\ge1, we get 0 < 1/(j^2+3j) \\le 1/j^2 termwise, and \\sum 1/j^2 converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 56,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j^2+4j}",
+    "answer": "Comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Absolute convergence"
+    ],
+    "justification": "Since j^2+4j \\ge j^2 for j\\ge1, we get 0 < 1/(j^2+4j) \\le 1/j^2 termwise, and \\sum 1/j^2 converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 57,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j^2+5j}",
+    "answer": "Comparison",
+    "distractors": [
+      "p-series",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "Since j^2+5j \\ge j^2 for j\\ge1, we get 0 < 1/(j^2+5j) \\le 1/j^2 termwise, and \\sum 1/j^2 converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 58,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j!}",
+    "answer": "Comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "Since j! \\ge 2^{j-1} for all j\\ge1, we get 0 < 1/(j!+0) \\le 1/j! \\le 2\\cdot(1/2)^j termwise, and this bounding geometric series converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 59,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j!+1}",
+    "answer": "Comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "Since j! \\ge 2^{j-1} for all j\\ge1, we get 0 < 1/(j!+1) \\le 1/j! \\le 2\\cdot(1/2)^j termwise, and this bounding geometric series converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 60,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j!+2}",
+    "answer": "Comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "Since j! \\ge 2^{j-1} for all j\\ge1, we get 0 < 1/(j!+2) \\le 1/j! \\le 2\\cdot(1/2)^j termwise, and this bounding geometric series converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 61,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{j!+3}",
+    "answer": "Comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Absolute convergence"
+    ],
+    "justification": "Since j! \\ge 2^{j-1} for all j\\ge1, we get 0 < 1/(j!+3) \\le 1/j! \\le 2\\cdot(1/2)^j termwise, and this bounding geometric series converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 62,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{2^j+j}",
+    "answer": "Comparison",
+    "distractors": [
+      "p-series",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "Since 2^j+j \\ge 2^j for j\\ge1, we get 0 < 1/(2^j+j) \\le (1/2)^j termwise, and this bounding geometric series (ratio 1/2<1) converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 63,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{3^j+j}",
+    "answer": "Comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "Since 3^j+j \\ge 3^j for j\\ge1, we get 0 < 1/(3^j+j) \\le (1/3)^j termwise, and this bounding geometric series (ratio 1/3<1) converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 64,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{2^j+2j}",
+    "answer": "Comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "Since 2^j+2j \\ge 2^j for j\\ge1, we get 0 < 1/(2^j+2j) \\le (1/2)^j termwise, and this bounding geometric series (ratio 1/2<1) converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 65,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{1}{3^j+2j}",
+    "answer": "Comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "Since 3^j+2j \\ge 3^j for j\\ge1, we get 0 < 1/(3^j+2j) \\le (1/3)^j termwise, and this bounding geometric series (ratio 1/3<1) converges, so by direct comparison the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 66,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3j^2 - j + 4}{j^4+5j+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 67,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2j^2 - 3j + 7}{j^5+2j+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "p-series",
+      "Ratio",
+      "Absolute convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 68,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{4j - 1}{j^3+6j+2}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Ratio",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 69,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j^2 - j + 1}{j^4+j+3}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 70,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{5j - 3}{j^4+j^2+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 71,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j^2 + 3j - 2}{2j^5+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 72,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{7j - 4}{3j^3+j+2}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 73,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3j^2 + 2}{j^4+4j-1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "p-series",
+      "Ratio",
+      "Absolute convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 74,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sqrt{j+1}}{j^3+3}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Ratio",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 75,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sqrt{j}}{j^2+5}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 76,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sqrt{2j+1}}{j^3+j+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 77,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sqrt{j^2+1}}{j^4+2}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 78,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j^{2/3} - 1}{j^3+2}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 79,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j^{1/2} - 1}{j^3+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "p-series",
+      "Ratio",
+      "Absolute convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 80,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{6j - 5}{j^4-j+10}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Ratio",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 81,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3j - 2}{j^3+4}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 82,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j^2 - 2j + 5}{j^4+3}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 83,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{4j^2 - j + 1}{2j^4+j+7}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 84,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j^{3/2}}{j^3+j+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 85,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2j^{3/2} - 1}{j^4+2}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "p-series",
+      "Ratio",
+      "Absolute convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 86,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j + 5}{j^3+j^2+2}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Ratio",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 87,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3j - 1}{j^3+5}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 88,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j^2 + 1}{j^4+3j+2}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 89,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sqrt{j} + 3}{j^3+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 90,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2j + 3}{j^3+2j^2+1}",
+    "answer": "Limit comparison",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "No single obvious constant bounds this termwise, but the numerator and denominator have clear polynomial order, so comparing the asymptotic ratio to a suitable p-series (limit comparison) shows convergence.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 91,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{1}{j(\\ln j)^2}",
+    "answer": "Integral",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 92,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{1}{j(\\ln j)^3}",
+    "answer": "Integral",
+    "distractors": [
+      "Comparison",
+      "Limit comparison",
+      "Absolute convergence"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available.",
+      "Limit comparison": "Comparing to any fixed power 1/j^q either forces the ratio to 0 or to infinity, never a finite positive number, so the limit comparison test is inconclusive.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 93,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{2}{j(\\ln j)^2}",
+    "answer": "Integral",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 94,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{3}{j(\\ln j)^{3/2}}",
+    "answer": "Integral",
+    "distractors": [
+      "p-series",
+      "Ratio",
+      "Comparison"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available."
+    }
+  },
+  {
+    "id": 95,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{1}{j(\\ln j)^{5/2}}",
+    "answer": "Integral",
+    "distractors": [
+      "Limit comparison",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Limit comparison": "Comparing to any fixed power 1/j^q either forces the ratio to 0 or to infinity, never a finite positive number, so the limit comparison test is inconclusive.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 96,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{\\ln j}{j^2}",
+    "answer": "Integral",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply."
+    }
+  },
+  {
+    "id": 97,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{\\ln j}{j^3}",
+    "answer": "Integral",
+    "distractors": [
+      "Ratio",
+      "Comparison",
+      "Limit comparison"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available.",
+      "Limit comparison": "Comparing to any fixed power 1/j^q either forces the ratio to 0 or to infinity, never a finite positive number, so the limit comparison test is inconclusive."
+    }
+  },
+  {
+    "id": 98,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{2\\ln j}{j^2}",
+    "answer": "Integral",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 99,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{\\ln j}{j^{3/2}}",
+    "answer": "Integral",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 100,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{(\\ln j)^2}{j^2}",
+    "answer": "Integral",
+    "distractors": [
+      "Comparison",
+      "Limit comparison",
+      "Absolute convergence"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available.",
+      "Limit comparison": "Comparing to any fixed power 1/j^q either forces the ratio to 0 or to infinity, never a finite positive number, so the limit comparison test is inconclusive.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 101,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{(\\ln j)^2}{j^3}",
+    "answer": "Integral",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 102,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{5}{j(\\ln j)^4}",
+    "answer": "Integral",
+    "distractors": [
+      "p-series",
+      "Ratio",
+      "Comparison"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available."
+    }
+  },
+  {
+    "id": 103,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{\\ln j}{j^{5/2}}",
+    "answer": "Integral",
+    "distractors": [
+      "Limit comparison",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Limit comparison": "Comparing to any fixed power 1/j^q either forces the ratio to 0 or to infinity, never a finite positive number, so the limit comparison test is inconclusive.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 104,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{3\\ln j}{j^3}",
+    "answer": "Integral",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply."
+    }
+  },
+  {
+    "id": 105,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{1}{j(\\ln j)^{7/2}}",
+    "answer": "Integral",
+    "distractors": [
+      "Ratio",
+      "Comparison",
+      "Limit comparison"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available.",
+      "Limit comparison": "Comparing to any fixed power 1/j^q either forces the ratio to 0 or to infinity, never a finite positive number, so the limit comparison test is inconclusive."
+    }
+  },
+  {
+    "id": 106,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{(\\ln j)^2}{j^{5/2}}",
+    "answer": "Integral",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 107,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{4}{j(\\ln j)^3}",
+    "answer": "Integral",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 108,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{\\ln j}{j^4}",
+    "answer": "Integral",
+    "distractors": [
+      "Comparison",
+      "Limit comparison",
+      "Absolute convergence"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available.",
+      "Limit comparison": "Comparing to any fixed power 1/j^q either forces the ratio to 0 or to infinity, never a finite positive number, so the limit comparison test is inconclusive.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 109,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{2(\\ln j)^2}{j^3}",
+    "answer": "Integral",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 110,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{6}{j(\\ln j)^{11/4}}",
+    "answer": "Integral",
+    "distractors": [
+      "p-series",
+      "Ratio",
+      "Comparison"
+    ],
+    "justification": "The corresponding function f(x) is positive, continuous and eventually decreasing, and the improper integral \\int f(x)\\,dx converges, so by the integral test the series converges.",
+    "whyNot": {
+      "p-series": "The extra logarithmic factor means this isn't exactly c/j^p for any single p, so the p-series test doesn't directly apply.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing.",
+      "Comparison": "Bounding out the logarithmic factor cleanly would need an extra growth-rate lemma first, so an immediate termwise comparison isn't available."
+    }
+  },
+  {
+    "id": 111,
+    "latex": "\\sum_{j=1}^{\\infty} j\\left(\\frac{1}{2}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Comparison"
+    ],
+    "justification": "With a_j = j^1(1/2)^j, the ratio |a_{j+1}/a_j| \\to 1/2 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route."
+    }
+  },
+  {
+    "id": 112,
+    "latex": "\\sum_{j=1}^{\\infty} j^2\\left(\\frac{1}{2}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "p-series",
+      "Comparison",
+      "Limit comparison"
+    ],
+    "justification": "With a_j = j^2(1/2)^j, the ratio |a_{j+1}/a_j| \\to 1/2 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target."
+    }
+  },
+  {
+    "id": 113,
+    "latex": "\\sum_{j=1}^{\\infty} j^3\\left(\\frac{1}{2}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Comparison",
+      "Limit comparison",
+      "Absolute convergence"
+    ],
+    "justification": "With a_j = j^3(1/2)^j, the ratio |a_{j+1}/a_j| \\to 1/2 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 114,
+    "latex": "\\sum_{j=1}^{\\infty} j\\left(\\frac{1}{3}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Limit comparison",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "With a_j = j^1(1/3)^j, the ratio |a_{j+1}/a_j| \\to 1/3 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 115,
+    "latex": "\\sum_{j=1}^{\\infty} j^2\\left(\\frac{1}{3}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "With a_j = j^2(1/3)^j, the ratio |a_{j+1}/a_j| \\to 1/3 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 116,
+    "latex": "\\sum_{j=1}^{\\infty} j\\left(\\frac{2}{5}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "With a_j = j^1(2/5)^j, the ratio |a_{j+1}/a_j| \\to 2/5 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 117,
+    "latex": "\\sum_{j=1}^{\\infty} j^2\\left(\\frac{2}{5}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "With a_j = j^2(2/5)^j, the ratio |a_{j+1}/a_j| \\to 2/5 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 118,
+    "latex": "\\sum_{j=1}^{\\infty} j\\left(\\frac{3}{4}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Comparison"
+    ],
+    "justification": "With a_j = j^1(3/4)^j, the ratio |a_{j+1}/a_j| \\to 3/4 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route."
+    }
+  },
+  {
+    "id": 119,
+    "latex": "\\sum_{j=1}^{\\infty} j^2\\left(\\frac{3}{4}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "p-series",
+      "Comparison",
+      "Limit comparison"
+    ],
+    "justification": "With a_j = j^2(3/4)^j, the ratio |a_{j+1}/a_j| \\to 3/4 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target."
+    }
+  },
+  {
+    "id": 120,
+    "latex": "\\sum_{j=1}^{\\infty} j\\left(\\frac{1}{4}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Comparison",
+      "Limit comparison",
+      "Absolute convergence"
+    ],
+    "justification": "With a_j = j^1(1/4)^j, the ratio |a_{j+1}/a_j| \\to 1/4 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 121,
+    "latex": "\\sum_{j=1}^{\\infty} j^3\\left(\\frac{1}{4}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Limit comparison",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "With a_j = j^3(1/4)^j, the ratio |a_{j+1}/a_j| \\to 1/4 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 122,
+    "latex": "\\sum_{j=1}^{\\infty} j\\left(\\frac{2}{3}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "With a_j = j^1(2/3)^j, the ratio |a_{j+1}/a_j| \\to 2/3 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 123,
+    "latex": "\\sum_{j=1}^{\\infty} j^2\\left(\\frac{2}{3}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "With a_j = j^2(2/3)^j, the ratio |a_{j+1}/a_j| \\to 2/3 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 124,
+    "latex": "\\sum_{j=1}^{\\infty} j\\left(\\frac{3}{5}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "With a_j = j^1(3/5)^j, the ratio |a_{j+1}/a_j| \\to 3/5 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 125,
+    "latex": "\\sum_{j=1}^{\\infty} j^2\\left(\\frac{4}{5}\\right)^j",
+    "answer": "Ratio",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Comparison"
+    ],
+    "justification": "With a_j = j^2(4/5)^j, the ratio |a_{j+1}/a_j| \\to 4/5 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route."
+    }
+  },
+  {
+    "id": 126,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "p-series",
+      "Comparison",
+      "Limit comparison"
+    ],
+    "justification": "With a_j = 2^j/j!, the ratio a_{j+1}/a_j = 2/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target."
+    }
+  },
+  {
+    "id": 127,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{3^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Comparison",
+      "Limit comparison",
+      "Absolute convergence"
+    ],
+    "justification": "With a_j = 3^j/j!, the ratio a_{j+1}/a_j = 3/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 128,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{4^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Limit comparison",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "With a_j = 4^j/j!, the ratio a_{j+1}/a_j = 4/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 129,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{5^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "With a_j = 5^j/j!, the ratio a_{j+1}/a_j = 5/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 130,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{6^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "With a_j = 6^j/j!, the ratio a_{j+1}/a_j = 6/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 131,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{7^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "With a_j = 7^j/j!, the ratio a_{j+1}/a_j = 7/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 132,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{8^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Comparison"
+    ],
+    "justification": "With a_j = 8^j/j!, the ratio a_{j+1}/a_j = 8/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route."
+    }
+  },
+  {
+    "id": 133,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{9^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "p-series",
+      "Comparison",
+      "Limit comparison"
+    ],
+    "justification": "With a_j = 9^j/j!, the ratio a_{j+1}/a_j = 9/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target."
+    }
+  },
+  {
+    "id": 134,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{10^j}{j!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Comparison",
+      "Limit comparison",
+      "Absolute convergence"
+    ],
+    "justification": "With a_j = 10^j/j!, the ratio a_{j+1}/a_j = 10/(j+1) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add."
+    }
+  },
+  {
+    "id": 135,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{(j!)^2}{(2j)!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Limit comparison",
+      "Absolute convergence",
+      "Alternating"
+    ],
+    "justification": "With a_j = (j!)^2/(2j)!, the ratio a_{j+1}/a_j = (j+1)^2/((2j+1)(2j+2)) \\to 1/4 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target.",
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 136,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{2(j!)^2}{(2j)!}",
+    "answer": "Ratio",
+    "distractors": [
+      "Absolute convergence",
+      "Alternating",
+      "Conditional convergence"
+    ],
+    "justification": "With a_j = 2(j!)^2/(2j)!, the ratio still tends to 1/4 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Absolute convergence": "The terms are already nonnegative (no sign variation to speak of), so there's nothing for the absolute-convergence theorem to add.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation."
+    }
+  },
+  {
+    "id": 137,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{(2j)!}{(j!)^2\\,5^j}",
+    "answer": "Ratio",
+    "distractors": [
+      "Alternating",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "With a_j = (2j)!/((j!)^2 5^j), the ratio a_{j+1}/a_j = (2j+1)(2j+2)/((j+1)^2\\cdot5) \\to 4/5 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 138,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{(2j)!}{(j!)^2\\,6^j}",
+    "answer": "Ratio",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "p-series"
+    ],
+    "justification": "With a_j = (2j)!/((j!)^2 6^j), the ratio tends to 4/6 = 2/3 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Conditional convergence": "There's no trigonometric oscillating factor like sin(nj) or cos(nj) driving the sign here, so this is not the Dirichlet-type situation.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 139,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{(2j)!}{(j!)^2\\,8^j}",
+    "answer": "Ratio",
+    "distractors": [
+      "Geometric series",
+      "p-series",
+      "Comparison"
+    ],
+    "justification": "With a_j = (2j)!/((j!)^2 8^j), the ratio tends to 4/8 = 1/2 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route."
+    }
+  },
+  {
+    "id": 140,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{j!}{(2j)!}",
+    "answer": "Ratio",
+    "distractors": [
+      "p-series",
+      "Comparison",
+      "Limit comparison"
+    ],
+    "justification": "With a_j = j!/(2j)!, the ratio a_{j+1}/a_j = (j+1)/((2j+1)(2j+2)) \\to 0 < 1, so by the ratio test the series converges.",
+    "whyNot": {
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Comparison": "Bounding this termwise would mean re-deriving the same factorial/exponential growth estimate that the ratio test already handles directly, so a direct comparison isn't a clean route.",
+      "Limit comparison": "There's no polynomial-order benchmark that matches this term's growth, so a limit comparison doesn't have a natural target."
+    }
+  },
+  {
+    "id": 141,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(j^2)}{j^{2}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Comparison",
+      "Integral"
+    ],
+    "justification": "Since |\\sin(j^2)| \\le 1, the term is bounded by 1/j^{2} termwise, and \\sum 1/j^{2} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written.",
+      "Integral": "The comparison function isn't eventually monotonic (the oscillating factor keeps it from decreasing steadily), so the integral test's hypotheses fail."
+    }
+  },
+  {
+    "id": 142,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(j^2)}{j^{3}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Limit comparison",
+      "Alternating"
+    ],
+    "justification": "Since |\\cos(j^2)| \\le 1, the term is bounded by 1/j^{3} termwise, and \\sum 1/j^{3} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 143,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(j^3)}{j^{2}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Ratio",
+      "Geometric series"
+    ],
+    "justification": "Since |\\sin(j^3)| \\le 1, the term is bounded by 1/j^{2} termwise, and \\sum 1/j^{2} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 144,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(j^3)}{j^{4}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Integral",
+      "p-series"
+    ],
+    "justification": "Since |\\cos(j^3)| \\le 1, the term is bounded by 1/j^{4} termwise, and \\sum 1/j^{4} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Integral": "The comparison function isn't eventually monotonic (the oscillating factor keeps it from decreasing steadily), so the integral test's hypotheses fail.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 145,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(3j)}{j^{2}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Alternating",
+      "Comparison"
+    ],
+    "justification": "Since |\\sin(3j)| \\le 1, the term is bounded by 1/j^{2} termwise, and \\sum 1/j^{2} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 146,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(5j)}{j^{3}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "Limit comparison"
+    ],
+    "justification": "Since |\\cos(5j)| \\le 1, the term is bounded by 1/j^{3} termwise, and \\sum 1/j^{3} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 147,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(2j)}{j^{\\frac{5}{2}}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "Since |\\sin(2j)| \\le 1, the term is bounded by 1/j^{\\frac{5}{2}} termwise, and \\sum 1/j^{\\frac{5}{2}} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here."
+    }
+  },
+  {
+    "id": 148,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos j}{j^{2}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Comparison",
+      "Integral"
+    ],
+    "justification": "Since |\\cos j| \\le 1, the term is bounded by 1/j^{2} termwise, and \\sum 1/j^{2} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written.",
+      "Integral": "The comparison function isn't eventually monotonic (the oscillating factor keeps it from decreasing steadily), so the integral test's hypotheses fail."
+    }
+  },
+  {
+    "id": 149,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin j}{j^{3}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Limit comparison",
+      "Alternating"
+    ],
+    "justification": "Since |\\sin j| \\le 1, the term is bounded by 1/j^{3} termwise, and \\sum 1/j^{3} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 150,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(2j)}{j^{4}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Ratio",
+      "Geometric series"
+    ],
+    "justification": "Since |\\cos(2j)| \\le 1, the term is bounded by 1/j^{4} termwise, and \\sum 1/j^{4} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 151,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(j^2)}{2^j}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Integral",
+      "p-series"
+    ],
+    "justification": "Since |\\sin(j^2)| \\le 1, the term is bounded by (1/2)^j termwise, and this geometric series converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Integral": "The comparison function isn't eventually monotonic (the oscillating factor keeps it from decreasing steadily), so the integral test's hypotheses fail.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 152,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(j^3)}{3^j}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Alternating",
+      "Comparison"
+    ],
+    "justification": "Since |\\cos(j^3)| \\le 1, the term is bounded by (1/3)^j termwise, and this geometric series converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 153,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(4j)}{j^{2}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "Limit comparison"
+    ],
+    "justification": "Since |\\sin(4j)| \\le 1, the term is bounded by 1/j^{2} termwise, and \\sum 1/j^{2} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 154,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(3j)}{j^{3}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "p-series",
+      "Ratio"
+    ],
+    "justification": "Since |\\cos(3j)| \\le 1, the term is bounded by 1/j^{3} termwise, and \\sum 1/j^{3} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here."
+    }
+  },
+  {
+    "id": 155,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin j}{2^j}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Comparison",
+      "Integral"
+    ],
+    "justification": "Since |\\sin j| \\le 1, the term is bounded by (1/2)^j termwise, and this geometric series converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written.",
+      "Integral": "The comparison function isn't eventually monotonic (the oscillating factor keeps it from decreasing steadily), so the integral test's hypotheses fail."
+    }
+  },
+  {
+    "id": 156,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos j}{3^j}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Limit comparison",
+      "Alternating"
+    ],
+    "justification": "Since |\\cos j| \\le 1, the term is bounded by (1/3)^j termwise, and this geometric series converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met."
+    }
+  },
+  {
+    "id": 157,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(2j)\\cos j}{j^{2}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Ratio",
+      "Geometric series"
+    ],
+    "justification": "Since |\\sin(2j)\\cos j| \\le 1, the term is bounded by 1/j^{2} termwise, and \\sum 1/j^{2} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 158,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(j^2)}{j^{\\frac{7}{2}}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Integral",
+      "p-series"
+    ],
+    "justification": "Since |\\cos(j^2)| \\le 1, the term is bounded by 1/j^{\\frac{7}{2}} termwise, and \\sum 1/j^{\\frac{7}{2}} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Integral": "The comparison function isn't eventually monotonic (the oscillating factor keeps it from decreasing steadily), so the integral test's hypotheses fail.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 159,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(5j)}{j^{3}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Alternating",
+      "Comparison"
+    ],
+    "justification": "Since |\\sin(5j)| \\le 1, the term is bounded by 1/j^{3} termwise, and \\sum 1/j^{3} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Alternating": "The sign pattern is not a literal (-1)^j alternation, so the alternating series test's hypotheses aren't met.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 160,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(4j)}{j^{2}}",
+    "answer": "Absolute convergence",
+    "distractors": [
+      "Conditional convergence",
+      "Geometric series",
+      "Limit comparison"
+    ],
+    "justification": "Since |\\cos(4j)| \\le 1, the term is bounded by 1/j^{2} termwise, and \\sum 1/j^{2} converges, so the series is absolutely convergent, hence convergent.",
+    "whyNot": {
+      "Conditional convergence": "This series is in fact absolutely convergent (the envelope over j^p is already summable), so it is not merely conditionally convergent.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 161,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{j}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Ratio"
+    ],
+    "justification": "a_j = \\frac{1}{j} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 162,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{\\sqrt{j}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = \\frac{1}{\\sqrt{j}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 163,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{1}{j^{1/3}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Limit comparison"
+    ],
+    "justification": "a_j = \\frac{1}{j^{1/3}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 164,
+    "latex": "\\sum_{j=2}^{\\infty} (-1)^{j} \\frac{\\ln j}{j}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Integral"
+    ],
+    "justification": "a_j = \\frac{\\ln j}{j} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Integral": "The integral test is stated for nonnegative series; it doesn't apply directly to this signed, oscillating series."
+    }
+  },
+  {
+    "id": 165,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{1}{\\ln(j+1)}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "a_j = \\frac{1}{\\ln(j+1)} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 166,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{j+3}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "p-series"
+    ],
+    "justification": "a_j = \\frac{1}{j+3} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 167,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{j}{j^2+1}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Ratio"
+    ],
+    "justification": "a_j = \\frac{j}{j^2+1} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 168,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{2j-1}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = \\frac{1}{2j-1} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 169,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{1}{j^{2/3}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Limit comparison"
+    ],
+    "justification": "a_j = \\frac{1}{j^{2/3}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 170,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{j+\\ln j}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Integral"
+    ],
+    "justification": "a_j = \\frac{1}{j+\\ln j} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Integral": "The integral test is stated for nonnegative series; it doesn't apply directly to this signed, oscillating series."
+    }
+  },
+  {
+    "id": 171,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{1}{\\sqrt{j+2}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "a_j = \\frac{1}{\\sqrt{j+2}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 172,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{j^{3/4}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "p-series"
+    ],
+    "justification": "a_j = \\frac{1}{j^{3/4}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 173,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{\\ln(j+1)}{j+1}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Ratio"
+    ],
+    "justification": "a_j = \\frac{\\ln(j+1)}{j+1} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 174,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{3j-2}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = \\frac{1}{3j-2} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 175,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{1}{j^{4/5}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Limit comparison"
+    ],
+    "justification": "a_j = \\frac{1}{j^{4/5}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 176,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{\\sqrt{j}}{j+1}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Integral"
+    ],
+    "justification": "a_j = \\frac{\\sqrt{j}}{j+1} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Integral": "The integral test is stated for nonnegative series; it doesn't apply directly to this signed, oscillating series."
+    }
+  },
+  {
+    "id": 177,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j+1} \\frac{1}{4j+1}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Geometric series"
+    ],
+    "justification": "a_j = \\frac{1}{4j+1} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 178,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{j^{5/6}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "p-series"
+    ],
+    "justification": "a_j = \\frac{1}{j^{5/6}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 179,
+    "latex": "\\sum_{j=2}^{\\infty} (-1)^{j+1} \\frac{\\ln j}{\\sqrt{j}}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Ratio"
+    ],
+    "justification": "a_j = \\frac{\\ln j}{\\sqrt{j}} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Ratio": "Applying the ratio test gives \\lim |a_{j+1}/a_j| = 1, which is the classic inconclusive case — it settles nothing."
+    }
+  },
+  {
+    "id": 180,
+    "latex": "\\sum_{j=1}^{\\infty} (-1)^{j} \\frac{1}{2j+3}",
+    "answer": "Alternating",
+    "distractors": [
+      "Absolute convergence",
+      "Conditional convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = \\frac{1}{2j+3} is eventually positive, decreasing, and \\to 0, while \\sum a_j diverges, so by the alternating series test the series converges (conditionally).",
+    "whyNot": {
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Conditional convergence": "The oscillation comes from sin(nj)/cos(nj), not a bare (-1)^j alternation, so in this dataset's convention that's labelled Conditional convergence rather than Alternating.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 181,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(j)}{j}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = 1/j is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 182,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(j)}{\\sqrt{j}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Limit comparison"
+    ],
+    "justification": "a_j = 1/\\sqrt{j} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 183,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(2j)}{j}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Ratio"
+    ],
+    "justification": "a_j = 1/j is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(2j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here."
+    }
+  },
+  {
+    "id": 184,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(3j)}{\\sqrt{j}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Integral"
+    ],
+    "justification": "a_j = 1/\\sqrt{j} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(3j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Integral": "The integral test is stated for nonnegative, monotonic series; it doesn't apply to this signed, oscillating series."
+    }
+  },
+  {
+    "id": 185,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(3j)}{j^{2/3}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Geometric series"
+    ],
+    "justification": "a_j = 1/j^{2/3} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(3j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 186,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(2j)}{j^{3/4}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "a_j = 1/j^{3/4} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(2j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 187,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(4j)}{\\sqrt{j}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = 1/\\sqrt{j} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(4j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 188,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(5j)}{j}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Limit comparison"
+    ],
+    "justification": "a_j = 1/j is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(5j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 189,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(5j)}{j^{4/5}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Ratio"
+    ],
+    "justification": "a_j = 1/j^{4/5} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(5j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here."
+    }
+  },
+  {
+    "id": 190,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(4j)}{j^{2/3}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Integral"
+    ],
+    "justification": "a_j = 1/j^{2/3} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(4j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Integral": "The integral test is stated for nonnegative, monotonic series; it doesn't apply to this signed, oscillating series."
+    }
+  },
+  {
+    "id": 191,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{\\sin(j)}{\\ln j}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Geometric series"
+    ],
+    "justification": "a_j = 1/\\ln j is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 192,
+    "latex": "\\sum_{j=2}^{\\infty} \\frac{\\cos(j)}{\\ln(j+1)}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "a_j = 1/\\ln(j+1) is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 193,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(6j)}{j}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = 1/j is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(6j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 194,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(6j)}{\\sqrt{j}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Limit comparison"
+    ],
+    "justification": "a_j = 1/\\sqrt{j} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(6j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  },
+  {
+    "id": 195,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(7j)}{j^{3/4}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Ratio"
+    ],
+    "justification": "a_j = 1/j^{3/4} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(7j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Ratio": "The ratio of consecutive terms doesn't settle down to a single limit (and can hit zero), so the ratio test is inconclusive here."
+    }
+  },
+  {
+    "id": 196,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(7j)}{j}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Integral"
+    ],
+    "justification": "a_j = 1/j is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(7j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Integral": "The integral test is stated for nonnegative, monotonic series; it doesn't apply to this signed, oscillating series."
+    }
+  },
+  {
+    "id": 197,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(j)}{j^{1/3}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Geometric series"
+    ],
+    "justification": "a_j = 1/j^{1/3} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Geometric series": "The term is not of the exact form c\\,r^j (a genuine constant ratio between consecutive terms is missing), so it isn't a geometric series."
+    }
+  },
+  {
+    "id": 198,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(2j)}{j^{2/3}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "p-series"
+    ],
+    "justification": "a_j = 1/j^{2/3} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(2j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "p-series": "There is no plain constant-over-power-of-j form here (extra terms/factors get in the way), so the p-series test doesn't apply directly."
+    }
+  },
+  {
+    "id": 199,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\sin(3j)}{\\sqrt{j}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Comparison"
+    ],
+    "justification": "a_j = 1/\\sqrt{j} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\sin(3j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Comparison": "The original terms change sign, so the (nonnegative-terms) comparison test doesn't apply directly to this series as written."
+    }
+  },
+  {
+    "id": 200,
+    "latex": "\\sum_{j=1}^{\\infty} \\frac{\\cos(3j)}{j^{4/5}}",
+    "answer": "Conditional convergence",
+    "distractors": [
+      "Alternating",
+      "Absolute convergence",
+      "Limit comparison"
+    ],
+    "justification": "a_j = 1/j^{4/5} is positive, decreasing, and \\to 0 while \\sum a_j diverges; the partial sums of \\cos(3j) stay bounded, so by Dirichlet's test the series converges (conditionally).",
+    "whyNot": {
+      "Alternating": "The sign here alternates as a literal (-1)^j, not a trigonometric factor, so in this dataset's convention that's labelled Alternating rather than Conditional convergence.",
+      "Absolute convergence": "The absolute series here diverges, so this is not absolutely convergent — the correct label is conditional convergence, not absolute.",
+      "Limit comparison": "The original terms change sign, so there's no well-defined positive limit of a ratio to compare against — the limit comparison test needs eventually one-signed terms."
+    }
+  }
+]
